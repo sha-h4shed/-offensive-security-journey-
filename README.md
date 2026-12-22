@@ -1,9 +1,14 @@
-# -leveling-up-
+# -offensive-security-journey-
 My practical cybersecurity learning journey, projects and technical documentation.
+# Cybersecurity Portfolio
 
-# Cybersecurity Journey
+Aspiring Offensive Security Professional | India
 
-Hi! I'm an aspiring offensive security professional from India.
+I'm developing practical skills in web application security,
+penetration testing, and security research.
+
+My focus is on understanding vulnerabilities, reproducing
+them in authorised labs, and documenting remediation.
 
 ## About Me
 
